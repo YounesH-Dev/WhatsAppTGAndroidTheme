@@ -1,4 +1,4 @@
-&lt;div align=&quot;center&quot;&gt;
+
 
 # WhatsApp Theme for Telegram Android
 
@@ -8,9 +8,7 @@
 
 
 
-&lt;/div&gt;
 
-&lt;div dir=&quot;rtl&quot;&gt;
 
 ## معرفی
 
@@ -52,7 +50,7 @@
 
 > **نکته:** برای تغییر پس‌زمینه چت به تصویر دلخواه یا طرح واتساپ، پس از اعمال تم می‌توانید از مسیر **Settings → Chat Settings → Change Chat Wallpaper** تصویر زمینه دلخواه خود را بدون تغییر رنگ حباب‌ها تنظیم کنید.
 
-&lt;/div&gt;
+
 
 ## English Summary
 
